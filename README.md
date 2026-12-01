@@ -1,4 +1,5 @@
 # Real-Time Assistive Navigation System
+dsn project 
 
 An AI-powered navigation aid that helps visually impaired users understand their surroundings in real time — detecting obstacles, estimating distance, tracking motion, and speaking only when it matters. Built to run on a regular camera, with no specialized hardware required.
 
